@@ -1,0 +1,145 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="background-color: rgb(234, 240, 232);">
+
+    <div style="display: flex;background-color: rgb(255, 255, 255);align-items: center;gap: 0px;padding: -25px 10px 10px;height:80px;width:100%;margin:5px -15px;margin-top:-41px;box-sizing: border-box;">
+        <span>
+            <h2 style="display:inline;">&ensp;&ensp;HungerLink</h2>
+        </span>
+        <img src="photos/hungerlink_logo.jpe" style="height:25;width:25;">
+        <p style="color:rgb(103, 103, 103);margin-left: auto; margin: 0 20px 0 auto;">STUDENT VOLUNTEERING&ensp;&ensp;</p>
+    </div>
+    <!-- <br><br><br><br> -->
+    
+    <!--Small actions... and Toggle between Volunteer and Recruiteer page-->
+    <div style="color:#ffffff;background-color:#36415A;display: flex;align-items: center; padding: 0 24px;height:60px;width:100%;margin:-15;box-sizing: border-box">
+        <il>small actions. stronger communities</il>
+
+        <div style="margin-left: auto; display: flex; gap: 10px;margin: 0 -5px 0 auto;">
+            <button class="nav-btn" onclick="location.href='home2.html'">
+                Recruiter Home
+            </button>
+            <button class="nav-btn active" onclick="location.href='home.html'">
+                Volunteer Home
+            </button>
+        </div>
+    </div>
+    
+    <div style="padding: 14px;"></div>
+    <!---->
+
+    <button class="nav-btn" onclick="window.location.href='home.html'">⬅ Back to Positions</button>
+
+    <!--Application form box-->
+    <div style="background-color:#f0f4e9;border-radius:12px;padding:30px;width:450px;
+        margin:20px 450px;box-shadow:0 2px 10px rgba(0,0,0,0.15);">
+
+        <h1 id="apply-heading">Apply to position</h1>
+
+        <!--when apply button is clicked it opens the apply.html and displays the apply to + the position name-->
+        <script>
+            document.getElementById("apply-heading").textContent = "Apply to " + (new URLSearchParams(location.search).get("pos") || "a position");
+        </script>
+
+        <h2>Application Form</h2>
+        <form id="applicationform">
+                <fieldset>
+                    First Name:<br>
+                    <input type="text" id="firstname" placeholder="ex. Maya"><br><br>
+                    Last Name:<br>
+                    <input type="text" id="lastname" placeholder="ex. Smith"><br><br>
+                    Upload Resume (can be: .jpg, .png etc):<br>
+                    <input type="file" accept=".pdf,.jpg,.jpeg,image/jpeg,application/pdf"><br><br>
+                    Email:<br>
+                    <input type="text" id="email" placeholder="name@asp.ca"><br><br>
+                    Relevant Skills:<br>
+                    <textarea id="relevantSkills" rows="6" cols="50" placeholder="ex. Leadership, Communication, Python, Attention to detail"></textarea><br><br>
+                    <!-- <input type="submit" value="Send Feedback"></textarea> -->
+                    
+                    Level of Education:<br>
+                    <select name="educationLevel" id="grade(year)">
+                        <option value="select">select</option>
+                        <option value="highschool">Highschool</option>
+                        <option value="college">College</option>
+                        <option value="university">university</option>
+                        <option value="other">Other</option>
+                    </select><br><br>
+                    
+                    Other (Optional):
+                    <textarea id="program" rows="2" cols="50"></textarea><br><br>
+
+                    Program of Study:<br>
+                    <textarea id="program" rows="2" cols="50" placeholder="ex. Social Science"></textarea><br><br>
+                    
+                    Prefered Language:<br>
+                    <select name="educationLevel" id="grade(year)">
+                        <option value="select">select</option>
+                        <option value="highschool">Highschool</option>
+                        <option value="college">College</option>
+                        <option value="university">university</option>
+                        <option value="other">Other</option>
+                    </select><br><br>
+                    
+                    <!--Message confirmation after form submission-->
+                    <script>
+                        document.getElementById("applicationform").onsubmit = function() {
+                            document.getElementById("thankYouMessage").style.display = "block";
+                            document.getElementById("relevantSkills").value = ""; //this returns the text area to blank/default
+                            return false;
+                        };
+                    </script>
+                </fieldset><br>
+
+                <input type="submit" value="Submit Application">
+            </form>
+
+            <!--POP UP thank you message confirmation after form submission-->
+            <p id="thankYouMessage" style="display:none;">
+                Thank you for applying to this role. A coordinator will reach out to you between 48 business hours.
+            </p>
+        
+    </div>
+
+    <!-- WEBSITE FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <!-- ABOUT THE WEBSITE -->
+            <section class="footer-section">
+                <div class="footer-brand">HungerLink</div>
+                <p>
+                    Want to make an impact? Apply to volunteer in your communtiy today 
+                </p>
+            </section>
+
+            <!-- QUICK LINKS -->
+            <section class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="home.html">Volunteer Home</a>
+                <a href="home2.html">Recruiter Home</a>
+            </section>
+
+            <!-- CONTACT INFORMATION -->
+            <section class="footer-section">
+                <h3>Need Help? Contact your're positions coordinator</h3>
+            </section>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026
+                All rights reserved.
+            </p>
+        </div>
+    </footer>
+    
+</body>
+
+</html>

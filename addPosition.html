@@ -1,0 +1,296 @@
+<style>
+    /* ==============================
+    WEBSITE FOOTER
+    ================================= */
+    .site-footer {
+        background-color: #212529;
+        color: #f8f9fa;
+        padding: 40px 15px 0;
+        margin-top: 50px;
+        margin: 0 -15px -37px -15px;
+        width: 100%;
+    }
+
+    /* FOOTER CONTENT LAYOUT */
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+    /* FOOTER HEADINGS */
+    .footer-section h3 {
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+    /* FOOTER PARAGRAPHS */
+    .footer-section p {
+        color: #ced4da;
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 10px;
+    }
+
+    /* FOOTER LINKS */
+    .footer-section a {
+        display: block;
+        width: fit-content;
+        color: #ced4da;
+        text-decoration: none;
+        font-size: 14px;
+        margin-bottom: 10px;
+        transition: color 0.2s ease;
+    }
+
+    .footer-section a:hover {
+        color: #ffffff;
+        text-decoration: underline;
+    }
+
+    /* FOOTER BRAND */
+    .footer-brand {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: #ffffff;
+        margin-bottom: 12px;
+    }
+
+    /* FOOTER ICONS */
+    .footer-section i {
+        margin-right: 8px;
+        color: #adb5bd;
+    }
+
+    /* COPYRIGHT BAR */
+    .footer-bottom {
+        border-top: 1px solid #495057;
+        text-align: center;
+        padding: 18px 10px;
+        margin-top: 30px;
+    }
+
+    .footer-bottom p {
+        color: #adb5bd;
+        font-size: 13px;
+        margin: 0;
+    }
+
+    /* TABLET LAYOUT */
+    @media (max-width: 768px) {
+        .footer-container {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+    }
+
+    /* KEEP THE MAIN LAYOUT STRETCHED ABOVE THE FOOTER */
+    body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    body > .d-flex {
+        flex: 1;
+        align-items: stretch;
+    }
+
+    /* MAKE THE SIDEBAR FILL THE LAYOUT HEIGHT */
+    .sidebar {
+        align-self: stretch;
+        min-height: 100%;
+    }
+
+    /* REMOVE EXTRA SPACE BELOW THE MAIN CONTENT */
+    main {
+        margin-bottom: 0;
+    }
+
+    /* KEEP THE FOOTER CLOSE TO THE CONTENT */
+    .site-footer {
+        margin-top: 0;
+    }
+
+    body {
+        background: #bcb2a9;
+        font-family: Arial, sans-serif;
+        color: #332c22;
+        padding: 30px 15px;
+    }
+
+    .positions {
+        display: flex;
+        gap: 20px;
+        margin: 25px 0;
+    }
+
+    .position {
+        width: 300px;
+        padding: 10px;
+        background: #f0f4e9;
+        border: 2px solid  #969f89;
+        border-radius: 12px;
+        color: #020202;
+        font-size: 1.1rem;
+    }
+
+    .description{
+        width: 275px;
+        padding: 10px;
+        background: #969f89;
+        border-radius: 12px;
+        color: #020202;
+        font-size: 1.1rem;
+        margin-top: 5;    
+    }
+
+    .apply{
+        width: 300px;
+        height:50px;
+        background: #ffffff;
+        border-radius: 12px;
+        color: #020202;
+        font-size: 1.1rem;
+        margin-top: 5px;
+        border: 2px solid  #969f89;
+    }
+
+    .star{
+        height:40;
+        width:50;
+        border: none;
+        background: #f0f4e9;
+    }
+
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body style="background-color: rgb(234, 240, 232);">
+    <!--TITLE BAR-->
+    <div style="display: flex;background-color: rgb(255, 255, 255);align-items: center;gap: 0px;padding: -25px 10px 10px;height:80px;width:100%;margin:5px -15px;margin-top:-41px;box-sizing: border-box;">
+        <span>
+            <h2 style="display:inline;">&ensp;&ensp;HungerLink</h2>
+        </span>
+        <img src="photos/hungerlink_logo.jpe" style="height:25;width:25;">
+        <p style="color:rgb(103, 103, 103);margin-left: auto; margin: 0 20px 0 auto;">RECRUITER PAGE&ensp;&ensp;</p>
+    </div>
+    
+    <!--Small actions... and Toggle between Volunteer and Recruiteer page-->
+    <div style="color:#ffffff;background-color:#36415A;display: flex;align-items: center; padding: 0 24px;height:60px;width:100%;margin:-15;box-sizing: border-box">
+        <il>small actions. stronger communities</il>
+
+        <div style="margin-left: auto; display: flex; gap: 10px;margin: 0 -5px 0 auto;">
+            <button class="nav-btn" onclick="location.href='home2.html'">
+                Recruiter Home
+            </button>
+            <button class="nav-btn active" onclick="location.href='home.html'">
+                Volunteer Home
+            </button>
+        </div>
+    </div>
+
+    <div style="padding: 14px;"></div>
+    <!---->
+
+    <button class="nav-btn" onclick="window.location.href='home2.html'">⬅ Back to Positions</button>
+
+    <!--Application form box-->
+    <div style="background-color:#f0f4e9;border-radius:12px;padding:30px;width:450px;
+        margin:20px 40px;box-shadow:0 2px 10px rgba(0,0,0,0.15);">
+
+        <h1 id="apply-heading">Add position</h1>
+
+        <form id="newposition">
+            <fieldset><br>
+                Role Name:<br>
+                <input type="text" id="name"><br><br>
+
+                Role description (please include your name, your contact info, and the date and location of the position):
+                <textarea id="desc" rows="2" cols="50"></textarea><br><br>
+
+                time commitment<br>
+                <textarea id="time" rows="2" cols="50"></textarea><br><br>
+
+                Skill requirements<br>
+                <textarea id="skill" rows="2" cols="50"></textarea><br><br>
+
+                Expected acquired skills<br>
+                <textarea id="exp" rows="2" cols="50"></textarea><br><br>
+
+                <!--Message confirmation after form submission-->
+                <script>
+                    document.getElementById("newposition").onsubmit = function() {
+                        document.getElementById("confirmationMessage").style.display = "block";
+                        document.getElementById("name").value = ""; //this returns the input boxes to blank/default
+                        document.getElementById("desc").value = "";
+                        document.getElementById("skill").value = "";
+                        document.getElementById("time").value = "";
+                        document.getElementById("exp").value = "";
+                        return false;
+                    };
+                </script>
+
+            </fieldset><br>
+
+            <!-- Changed type="button" to "submit" in order to allow confirmation message to appear  -->
+            <button type="submit" id="create" onclick="createPost()">Create new position</button>
+        </form>
+
+        <!--POP UP thank you message confirmation after form submission-->
+        <p id="confirmationMessage" style="display:none;">
+            Position created succesfully!
+        </p>
+    
+    </div>
+
+    <!-- WEBSITE FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <!-- ABOUT THE WEBSITE -->
+            <section class="footer-section">
+                <div class="footer-brand">HungerLink</div>
+                <p>
+                    Want to make an impact? Apply to volunteer in your communtiy today 
+                </p>
+            </section>
+
+            <!-- QUICK LINKS -->
+            <section class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="home.html">Volunteer Home</a>
+                <a href="home2.html">Recruiter Home</a>
+            </section>
+
+            <!-- CONTACT INFORMATION -->
+            <section class="footer-section">
+                <h3>Need Help? Contact your're positions coordinator</h3>
+            </section>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026
+                All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src = "addPosition.js"></script>
+    <script src = "home2.js"></script>
+    
+</body>
+
+</html>
